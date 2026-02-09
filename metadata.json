@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Copy of ESP32 Pro System BLE Controller",
+  "description": "A production-grade BLE communication tool for managing audio uploads and motor controls on ESP32_PRO_SYSTEM firmware, strictly adhering to custom packet structures and timing constraints.",
+  "requestFramePermissions": [
+    "bluetooth"
+  ]
+}
